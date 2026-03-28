@@ -1,10 +1,6 @@
-# Payout Diligence — Website Repo
+# Payout Diligence
 
-> This file is for the `payout-diligence` git repo. The repo powers a static website sharing Wesley's acquisition diligence on Payout with advisors and potential co-investors. It is NOT documentation for the Payout app itself or the broader research workspace — those live separately.
-
-## What this repo is
-
-A single-page (soon multi-page) static HTML site deployed on Vercel via GitHub (`payout-diligence`, private, under WesleyMLau). No build step — commit and deploy. The site presents Wesley's diligence analysis on Payout to people who may have never heard of the company. Tone is honest, practical, operator-to-operator. No hype.
+> This file is for the `payout-diligence` git repo. The repo powers a static website sharing Wesley's acquisition diligence on Payout with advisors and potential co-investors. The canonical content lives in the Obsidian vault — this repo consumes it, not the other way around.
 
 ## About Payout (context for contributors)
 
@@ -12,78 +8,50 @@ Payout is a subscription iOS/Android app (React Native) that helps users discove
 
 Key facts: launched August 2025, $57K March 2026 MTD revenue (as of 3/16), 90%+ margins, two-person team (Connor — technical founder, Casper — influencer with 2-3M followers), brokered by Evernomic.
 
-## Site structure
+## Content sources (Obsidian vault)
 
-```
-payout-diligence/
-├── CLAUDE.md                                    # This file
-├── index.html                                   # Homepage — hero, KPIs, exec summary, operator thesis, timeline, site map
-│
-├── diligence/                                   # Subpages covering the deal analysis
-│   ├── competitive-landscape.html               # LIVE — PayMe, aggregators, moat analysis, bull/bear cases
-│   ├── customer-reviews.html                    # (planned) App Store reviews, sentiment analysis, user feedback themes
-│   ├── financial-customer-metrics.html          # (planned) Revenue, churn, cohort retention, subscriber economics
-│   ├── gtm-channels.html                        # (planned) Influencer pipeline, paid acquisition, referral
-│   ├── product-overview.html                    # (planned) How the app works, claim flow, settlement curation
-│   ├── technical-overview.html                  # (planned) Stack, backend, scraper infrastructure
-│   ├── about-the-team.html                      # (planned) Connor, Casper, growth team, roles
-│   ├── class-actions-and-arbitration.html       # (planned) Industry mechanics, how settlements work
-│   ├── transaction-overview.html                # (planned) Deal terms, structure, timeline
-│   └── risks-and-requirements.html              # (planned) What needs to be true, failure modes, mitigations
-│
-└── improvements/                                # (planned) Subpages covering the post-acquisition thesis
-    ├── ui-ux.html                               # (planned) Rebrand from influencer-coded to financial tool
-    ├── gtm.html                                 # (planned) Distribution diversification — SEO, paid, referral
-    ├── openclaw.html                            # (planned) Outsourced ops strategy
-    ├── product-expansion.html                   # (planned) Multi-tab "free money" platform vision
-    └── ads.html                                 # (planned) Ad monetization opportunities
-```
+The canonical source files live in the Obsidian vault, NOT in this repo. **Always read these files directly** before building or updating any page. They are actively maintained and may change between sessions.
 
-All subpages are currently "Coming Soon" in the sidebar. When building them, pull content from the Diligence Memo markdown files as the canonical source.
+Base path: `/Users/wesleylau/Library/CloudStorage/OneDrive-Personal/Obsidian Vault/wesleylau/Plan A/Payout/Diligence Memo`
 
-## Content sources (Diligence Memo → Website mapping)
+### Diligence
 
-The `Diligence Memo/` folder is structured to match the website sitemap 1:1:
+| Obsidian file | What it covers |
+|---|---|
+| `Diligence/Financial & Customer Metrics.md` | Revenue, churn, cohort retention, subscriber economics |
+| `Diligence/GTM — Current Channels & Distribution Risk.md` | Influencer pipeline, paid acquisition, referral, distribution concentration risk |
+| `Diligence/Product Overview.md` | How the app works, claim flow, settlement curation |
+| `Diligence/Technical Overview.md` | Stack, backend, scraper infrastructure |
+| `Diligence/About the Team.md` | Connor, Casper, growth team, roles |
+| `Diligence/Class Actions & Individual Arbitration.md` | Industry mechanics, how settlements work |
+| `Diligence/Transaction Overview.md` | Deal terms, structure, timeline |
+| `Diligence/What Needs to Be True & Risks.md` | What needs to be true, failure modes, mitigations |
 
-```
-Diligence Memo/
-├── Diligence/                              # → diligence/*.html
-│   ├── Customer Reviews & Sentiment.md     # → customer-reviews.html
-│   ├── Financial & Customer Metrics.md     # → financial-customer-metrics.html
-│   ├── GTM Channels.md                     # → gtm-channels.html
-│   ├── Product Overview.md                 # → product-overview.html
-│   ├── Technical Overview.md               # → technical-overview.html
-│   ├── About the Team.md                   # → about-the-team.html
-│   ├── Class Actions & Individual Arbitration.md  # → class-actions-and-arbitration.html
-│   ├── Transaction Overview.md             # → transaction-overview.html
-│   └── What Needs to Be True & Risks.md   # → risks-and-requirements.html
-├── Improvements/                           # → improvements/*.html
-│   ├── UI-UX.md                            # → ui-ux.html
-│   ├── GTM.md                              # → gtm.html
-│   ├── OpenClaw.md                         # → openclaw.html
-│   ├── Product Expansion.md               # → product-expansion.html
-│   └── Ads.md                              # → ads.html
-```
+### Improvements (post-acquisition thesis)
 
-Each markdown file in `Diligence/` and `Improvements/` is the canonical content source for its corresponding `.html` subpage.
+| Obsidian file | What it covers |
+|---|---|
+| `Improvements/UI-UX.md` | Rebrand from influencer-coded to financial tool |
+| `Improvements/GTM — Expansion.md` | Distribution diversification — SEO, paid, referral |
+| `Improvements/OpenClaw.md` | Outsourced ops strategy |
+| `Improvements/Product Expansion.md` | Multi-tab "free money" platform vision |
+| `Improvements/Ads.md` | Ad monetization opportunities |
 
-## Current homepage sections
+### Supporting files
 
-1. **Hero** — one-paragraph description of Payout + key stats
-2. **Key Metrics** — 5 KPI cards (placeholder, awaiting full data since inception Aug 2025)
-3. **Executive Summary** ("The Opportunity") — what's here and why it's interesting
-4. **Operator Thesis** ("What This Can Become") — long-form prose on the post-acquisition vision
-5. **Timeline** — process steps from broker call through close
-6. **Pages** — site map of all planned subpages with status badges
+| Obsidian file | What it covers |
+|---|---|
+| `Improvements/Product Expansion - Vertical Scoring.xlsx` | Scoring matrix for expansion verticals |
+
+All paths above are relative to the base path. If a file name doesn't match, check the vault folder for renames.
 
 ---
 
 ## Design Language
 
-The site follows an Apple-inspired design system. Everything below is the single source of truth for visual decisions. Follow these tokens and patterns when building new pages or components.
+The site follows an Apple-inspired design system. Everything below is the single source of truth for visual decisions. Follow these tokens and patterns when building pages or components.
 
 ### Color Tokens
-
 ```css
 /* Backgrounds */
 --bg: #fafafa;                        /* Page background */
@@ -177,15 +145,15 @@ Default: `all 0.2s` or `all 0.25s ease`. Sidebar: `0.3s` with the cubic-bezier c
 
 Single breakpoint at `768px`. Below it: container padding → 24px, all grids → single column, hero stats wrap, hero padding decreases to 60px. Sitemap grid also collapses to 1-column.
 
-### Adding New Subpages
+### Building Pages
 
-Each new subpage should be a standalone HTML file that:
-1. Imports Inter from Google Fonts
-2. Copies the full `:root` token block and base styles from `index.html`
-3. Includes the sidebar nav (copy from `index.html`, update the `active` class)
-4. Wraps content in `.container > .section` blocks
-5. Uses the component patterns above for cards, stats, and prose sections
-6. References the matching Diligence Memo markdown file as the content source
+Each page should:
+1. Import Inter from Google Fonts
+2. Use the full `:root` token block and base styles
+3. Include the sidebar nav (update the `active` class for the current page)
+4. Wrap content in `.container > .section` blocks
+5. Use the component patterns above for cards, stats, and prose sections
+6. Read the matching Diligence Memo markdown file from the Obsidian vault as the content source
 
 ---
 
