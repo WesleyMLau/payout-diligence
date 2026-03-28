@@ -21,6 +21,7 @@ payout-diligence/
 │
 ├── diligence/                                   # Subpages covering the deal analysis
 │   ├── competitive-landscape.html               # LIVE — PayMe, aggregators, moat analysis, bull/bear cases
+│   ├── customer-reviews.html                    # (planned) App Store reviews, sentiment analysis, user feedback themes
 │   ├── financial-customer-metrics.html          # (planned) Revenue, churn, cohort retention, subscriber economics
 │   ├── gtm-channels.html                        # (planned) Influencer pipeline, paid acquisition, referral
 │   ├── product-overview.html                    # (planned) How the app works, claim flow, settlement curation
@@ -47,6 +48,7 @@ The `Diligence Memo/` folder is structured to match the website sitemap 1:1:
 ```
 Diligence Memo/
 ├── Diligence/                              # → diligence/*.html
+│   ├── Customer Reviews & Sentiment.md     # → customer-reviews.html
 │   ├── Financial & Customer Metrics.md     # → financial-customer-metrics.html
 │   ├── GTM Channels.md                     # → gtm-channels.html
 │   ├── Product Overview.md                 # → product-overview.html
@@ -61,17 +63,9 @@ Diligence Memo/
 │   ├── OpenClaw.md                         # → openclaw.html
 │   ├── Product Expansion.md               # → product-expansion.html
 │   └── Ads.md                              # → ads.html
-└── _archive/                               # Original numbered sections (source material)
-    ├── 1 - The Business.md
-    ├── 2 - Customer Reviews & Sentiment.md
-    ├── 3 - The Industry.md
-    ├── 4 - Competitive Landscape.md
-    ├── 5 - Financial Analysis.md
-    ├── 6 - What Id Change.md
-    └── 7 - If This Doesnt Work.md
 ```
 
-Each markdown file in `Diligence/` and `Improvements/` is the canonical content source for its corresponding `.html` subpage. The `_archive/` folder preserves the original numbered sections the content was reorganized from.
+Each markdown file in `Diligence/` and `Improvements/` is the canonical content source for its corresponding `.html` subpage.
 
 ## Current homepage sections
 
